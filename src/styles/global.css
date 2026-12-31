@@ -802,58 +802,20 @@ strong {
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-/* Firma: versión compacta de Developer.tsx para el ancho del panel */
+/* Firma: tamaño compacto de Developer.astro para el ancho del panel */
 .developer-sign {
+  --dev-width: 100%;
+  --dev-gap: 8px;
+  --dev-avatar-size: 38px;
+  --dev-badge-size: 16px;
+  --dev-name-size: .78rem;
+  --dev-rol-size: .6rem;
+  --dev-link-size: 25px;
+  --dev-link-gap: 3px;
+  --dev-icon-size: 13px;
   grid-column: 1 / -1;
-  margin-inline: -6px;
-}
-
-.developer-sign .dev-card {
-  display: flex;
-  gap: 8px;
   margin-top: 2px;
-  padding: 4px 6px 4px 4px;
-}
-
-.developer-sign .dev-avatar {
-  width: 38px;
-  height: 38px;
-  padding: 2px;
-}
-
-.developer-sign .dev-avatar::after {
-  width: 16px;
-  height: 16px;
-  font-size: 8px;
-}
-
-.developer-sign .dev-text {
-  flex: 1;
-  min-width: 0;
-  padding-right: 0;
-  white-space: nowrap;
-}
-
-.developer-sign .dev-name {
-  font-size: .78rem;
-}
-
-.developer-sign .dev-rol {
-  font-size: .6rem;
-}
-
-.developer-sign .dev-links {
-  gap: 3px;
-}
-
-.developer-sign .dev-links a {
-  width: 25px;
-  height: 25px;
-}
-
-.developer-sign .dev-links svg {
-  width: 13px;
-  height: 13px;
+  margin-inline: -6px;
 }
 
 /* --------------------------------------------------------------------------
@@ -3141,63 +3103,27 @@ strong {
 
 /* Panel angosto: la firma se ajusta para no tapar el nombre */
 @media (min-width: 981px) and (max-width: 1380px) {
-  .zone-panel .developer-sign .dev-card {
-    gap: 6px;
-  }
-
-  .zone-panel .developer-sign .dev-name {
-    font-size: .68rem;
-  }
-
-  .zone-panel .developer-sign .dev-rol {
-    font-size: .54rem;
-  }
-
-  .zone-panel .developer-sign .dev-links {
-    gap: 2px;
-  }
-
-  .zone-panel .developer-sign .dev-links a {
-    width: 23px;
-    height: 23px;
+  .zone-panel .developer-sign {
+    --dev-gap: 6px;
+    --dev-name-size: .68rem;
+    --dev-rol-size: .54rem;
+    --dev-link-size: 23px;
+    --dev-link-gap: 2px;
   }
 }
 
 /* Firma dentro de la bienvenida móvil: botones más grandes para el dedo */
 .mobile-intro .developer-sign {
+  --dev-link-size: 34px;
+  --dev-link-gap: 6px;
+  --dev-icon-size: 16px;
   margin-inline: 0;
 }
 
-.mobile-intro .developer-sign .dev-name {
-  font-family: inherit;
-  font-size: .78rem;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: normal;
-}
-
-.mobile-intro .developer-sign .dev-links {
-  gap: 6px;
-}
-
-.mobile-intro .developer-sign .dev-links a {
-  width: 34px;
-  height: 34px;
-}
-
-.mobile-intro .developer-sign .dev-links svg {
-  width: 16px;
-  height: 16px;
-}
-
 @media (max-width: 350px) {
-  .mobile-intro .developer-sign .dev-links {
-    gap: 4px;
-  }
-
-  .mobile-intro .developer-sign .dev-links a {
-    width: 30px;
-    height: 30px;
+  .mobile-intro .developer-sign {
+    --dev-link-size: 30px;
+    --dev-link-gap: 4px;
   }
 }
 

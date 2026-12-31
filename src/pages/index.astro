@@ -1,7 +1,17 @@
 ---
 import '../styles/global.css';
-import Developer from '../components/Developer';
+import Developer from '../components/Developer.astro';
+import developerPhoto from '../components/developer.jpg';
 import { chain, overviewStats, sites, zones } from '../data/sites';
+
+const developer = {
+  name: 'Carlos Campos',
+  photo: developerPhoto,
+  email: 'ccamposn@minenergia.cl',
+  github: 'ccnmagnoo',
+  phone: '+56948611376',
+  message: 'Hola Carlos, junto con saludar, me interesa obtener más información.',
+};
 
 const zoneSiteCount = (zoneId: string) => sites.filter((site) => site.zone === zoneId).length;
 ---
@@ -225,7 +235,7 @@ const zoneSiteCount = (zoneId: string) => sites.filter((site) => site.zone === z
           <p><strong>Haz clic en el mapa</strong> para descubrir cada instalación.</p>
           <span class="hint-scroll">Arrastra para mover · Rueda o pinza para acercarte · Doble clic para acercar</span>
           <div class="developer-sign">
-            <Developer name="Carlos Campos" email="ccamposn@minenergia.cl" />
+            <Developer {...developer} />
           </div>
         </div>
       </aside>
@@ -314,7 +324,7 @@ const zoneSiteCount = (zoneId: string) => sites.filter((site) => site.zone === z
           <svg class="icon"><use href="#i-arrow"></use></svg>
         </button>
         <div class="developer-sign">
-          <Developer name="Carlos Campos" email="ccamposn@minenergia.cl" />
+          <Developer {...developer} />
         </div>
       </section>
 
