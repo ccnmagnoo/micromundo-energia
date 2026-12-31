@@ -9,15 +9,20 @@
     "preview": "astro preview",
     "check": "astro check",
     "deploy": "firebase deploy --only hosting:micromundoenergia",
-    "login":"firebase login --reauth"
+    "login": "firebase login --reauth"
   },
   "dependencies": {
+    "@astrojs/react": "^7.1.11",
     "astro": "^7.4.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "three": "^0.186.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/three": "^0.186.0",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0"
   }
 }

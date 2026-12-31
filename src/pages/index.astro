@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Developer from '../components/Developer';
 import { chain, overviewStats, sites, zones } from '../data/sites';
 
 const zoneSiteCount = (zoneId: string) => sites.filter((site) => site.zone === zoneId).length;
@@ -219,12 +220,13 @@ const zoneSiteCount = (zoneId: string) => sites.filter((site) => site.zone === z
             </button>
           ))}
         </div>
-
         <div class="zone-panel__hint">
           <span class="hint-icon"><svg class="icon"><use href="#i-mouse"></use></svg></span>
           <p><strong>Haz clic en el mapa</strong> para descubrir cada instalación.</p>
           <span class="hint-scroll">Arrastra para mover · Rueda o pinza para acercarte · Doble clic para acercar</span>
-          <span class="hint-scroll mailto"><a href="mailto:ccamposn@minenergia.cl?subject=Micro Mundo de la Energía">por Carlos Campos</a></span>
+          <div class="developer-sign">
+            <Developer name="Carlos Campos" email="ccamposn@minenergia.cl" />
+          </div>
         </div>
       </aside>
 
@@ -311,6 +313,9 @@ const zoneSiteCount = (zoneId: string) => sites.filter((site) => site.zone === z
           Recorrido guiado
           <svg class="icon"><use href="#i-arrow"></use></svg>
         </button>
+        <div class="developer-sign">
+          <Developer name="Carlos Campos" email="ccamposn@minenergia.cl" />
+        </div>
       </section>
 
       <section class="energy-chain" id="energy-chain" aria-label="Cadena de la energía">
